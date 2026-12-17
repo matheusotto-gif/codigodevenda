@@ -306,18 +306,65 @@ cakto-upsell-accept.btn:defined{padding:0}
 cakto-upsell-reject.no{cursor:pointer}
 cakto-upsell-reject.no:defined{padding:0}
 @media (max-width:760px){cakto-upsell-accept.btn{width:100%}}
+
+/* Dec 17: foto dele no topo do pós-compra */
+.uh .av{display:block;width:96px;height:96px;margin:0 auto 18px;border-radius:50%;object-fit:cover;border:2px solid var(--acc);box-shadow:0 0 0 6px rgba(255,194,26,.12),0 14px 40px -10px rgba(255,194,26,.45)}
+@media (max-width:720px){.uh .av{width:80px;height:80px;margin-bottom:14px}}
+
+/* Dec 17: soma de valor, garantia e urgência na oferta */
+.total .de.sum{color:var(--tx);font-size:19px;font-weight:700;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:inline-block}
+.total .de.sum s{color:var(--tx)}
+.total .hj{display:block;margin-top:16px;font:700 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.total .por{margin-top:8px}
+.total .pl{margin-bottom:14px}
+.total .gar{display:inline-flex;align-items:center;gap:8px;margin:0 auto 26px;font-size:15px;color:var(--tx);background:rgba(255,194,26,.08);border:1px solid rgba(255,194,26,.3);padding:10px 14px;border-radius:12px;text-align:left}
+.total .gar svg{color:var(--acc);flex:none}
+.total .urg{color:var(--mut);font-size:14px;line-height:1.5;max-width:380px;margin:14px auto 0}
+
+/* Dec 17b: selos de bônus no estilo do chip; botão do topo maior */
+.uh .tbd.l{display:inline-flex;align-items:center;gap:8px;font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,194,26,.35);background:rgba(255,194,26,.08);padding:9px 14px;border-radius:999px;margin:10px 4px 0!important}
+.uh .tbd.l::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc);flex:none}
+cakto-upsell-accept.btn{--ck-mh:72px}
+cakto-upsell-accept.btn:not(:defined){display:flex;align-items:center;justify-content:center;min-height:72px;padding:18px 28px;font-size:20px;line-height:1.15;text-align:center}
+
+/* Dec 17c: comparativo no estilo da página do curso (vídeo solto x código de venda) */
+.cmp3 .r{display:grid;grid-template-columns:1fr 1fr!important;border-top:1px solid var(--line)}
+.cmp3 .r:first-child{border-top:0}
+.cmp3 .r>span{display:flex;align-items:center;padding:20px 22px!important;margin:0;font-size:15.5px;line-height:1.45}
+.cmp3 .r>span.no{color:var(--mut);background:none;font-weight:400}
+.cmp3 .r>span.yes{background:rgba(255,194,26,.07);color:var(--tx);font-weight:700;border-left:1px solid rgba(255,194,26,.3)}
+.cmp3 .h>span{display:flex!important;font:700 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.cmp3 .h>span.no{color:var(--mut)}
+.cmp3 .h>span.yes{color:var(--acc)}
+.cmp3 .t{font-style:normal;display:block}
+.cmp3 .no .t:before{content:"✗ ";color:#ff6b6b;font-weight:700}
+.cmp3 .yes .t:before{content:"✓ ";color:var(--acc)}
+@media (max-width:720px){.cmp3 .r>span{padding:14px 12px!important;font-size:13.5px;line-height:1.4}.cmp3 .h>span{font-size:11px}}
+
+.cmp3 .no .t:before{content:none}
+.cmp3 .r>span.no{text-decoration:none!important;text-align:left;justify-content:flex-start}
+.cmp3 .r>span.no .t{text-decoration:none!important}
+.cmp3 .r>span.no{max-width:none;margin:0;display:flex}
+.stp .n{color:transparent;-webkit-text-stroke:1.5px rgba(255,194,26,.7);font:900 44px/1 var(--disp)}
+@media (max-width:720px){.stp .n{font-size:36px}}
+.total .de:not(.sum){white-space:nowrap}
+@media (max-width:720px){.total .de:not(.sum){font-size:clamp(12.5px,3.6vw,17px)}}
+.total .hj{line-height:1.4}
+.total .de.sum s{font-size:30px;text-decoration-color:#ff5c5c;text-decoration-thickness:3px}
 </style>
 </head>
 <body>
-<div class="bnr"><b>Compra aprovada!</b> O acesso ao curso já foi pro seu e-mail. Antes de sair, olha isso.</div>
+<div class="bnr"><b>Compra aprovada!</b> O acesso ao curso já foi pro<br><span style="white-space:nowrap">seu e-mail</span>. Antes de acessar, olha isso.</div>
 <main>
 <section class="uh">
   <div class="wrap">
+    <img class="av" src="/curso/img/avatar.webp" alt="Matheus Muniz" width="96" height="96" decoding="async">
     <span class="chip"><i></i>Oferta só pra quem acabou de entrar</span>
-    <h1>Quer que eu olhe a sua conta e te diga <span class="hl">o que fazer?</span></h1>
-    <p class="sub">Numa <b>aula estratégica individual</b>, eu assumo a sua conta com você: analiso o que você tem, passo as estratégias e te entrego o próximo passo. <b>A execução continua sendo sua.</b></p>
+    <h1>Quer que eu olhe a sua conta e te pegue pela mão mostrando <span class="hl">o que fazer?</span></h1>
+    <p class="sub">Numa <b>aula estratégica individual</b>, eu assumo a sua conta com você: analiso o que você tem, passo as estratégias e te entrego<br><span style="white-space:nowrap">o próximo passo</span>.</p>
     <br><div class="tbd l">1 hora · ao vivo pelo Google Meet</div>
-    <div class="tbd l" style="margin-left:8px">+ bônus: Mercado Ads na Prática e Minha Operação com IA</div>
+    <div class="tbd l" style="margin-left:8px">+ bônus: Mercado Ads na Prática</div>
+    <div class="tbd l" style="margin-left:8px">+ bônus: Minha Operação com IA</div>
     <div class="cta-c" style="margin-top:34px">
       <cakto-upsell-buttons><cakto-upsell-accept class="btn" data-upsell="aceitar" id="hero-cta" bg-color="#ffc21a" text-color="#0b0b0c" upsell-accept-url="members_area" offer-id="k2m5tin" app-base-url="https://app.cakto.com.br/" offer-type="upsell" upsell-reject-url="https://codigodevenda.com/tira-duvidas/">Sim, quero minha aula</cakto-upsell-accept></cakto-upsell-buttons>
       <cakto-upsell-buttons><cakto-upsell-reject class="no" data-upsell="recusar" upsell-reject-url="https://codigodevenda.com/tira-duvidas/">Não, obrigado. Vou seguir só com o curso.</cakto-upsell-reject></cakto-upsell-buttons>
@@ -327,23 +374,23 @@ cakto-upsell-reject.no:defined{padding:0}
 
 <section class="sec alt">
   <div class="wrap">
-    <div class="head"><span class="chip"><i></i>A diferença</span><h2>O curso te dá o mapa. <span class="hl">Na aula, eu leio junto com você.</span></h2></div>
-    <div class="cmp" role="table" aria-label="Só o curso comparado com curso e aula estratégica">
-      <div class="r h" role="row"><span role="columnheader"></span><span role="columnheader">Só o curso</span><span role="columnheader">Com a aula estratégica</span></div>
-      <div class="r" role="row"><b role="rowheader">Estratégia</b><span role="cell">Você aplica o método das aulas</span><span role="cell">Eu monto a estratégia em cima da sua conta</span></div>
-      <div class="r" role="row"><b role="rowheader">Produto</b><span role="cell">Você escolhe seguindo o curso</span><span role="cell">A gente olha junto o que faz sentido pra você</span></div>
-      <div class="r" role="row"><b role="rowheader">Erros</b><span role="cell">Você descobre errando</span><span role="cell">Eu aponto antes de custar dinheiro</span></div>
-      <div class="r" role="row"><b role="rowheader">Próximo passo</b><span role="cell">Você decide sozinho</span><span role="cell">Você sai da aula sabendo o que fazer</span></div>
-      <div class="r" role="row"><b role="rowheader">Execução</b><span role="cell">Sua</span><span role="cell">Continua sua, com o caminho mostrado por mim</span></div>
+    <div class="head"><span class="chip"><i></i>A diferença</span><h2>O curso te dá o mapa. <span class="hl">Na aula estratégica, eu leio o mapa e sigo junto com você.</span></h2></div>
+    <div class="cmp cmp3" role="table" aria-label="Só o curso comparado com curso e aula estratégica">
+      <div class="r h" role="row"><span class="no" role="columnheader">Só o curso</span><span class="yes" role="columnheader">Com a aula estratégica</span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Você aplica o método das aulas gravadas</em></span><span class="yes" role="cell"><em class="t">Eu monto a estratégia em cima da sua conta e dos seus produtos</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Você escolhe seguindo o curso</em></span><span class="yes" role="cell"><em class="t">A gente olha junto o que faz sentido pra você</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Pode ser que você erre em alguma parte.</em></span><span class="yes" role="cell"><em class="t">Eu analiso, aponto o erro antes de lhe custar dinheiro</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Você decide sozinho</em></span><span class="yes" role="cell"><em class="t">Você sai da aula com uma tomada de decisão mais assertiva</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Execução: sua</em></span><span class="yes" role="cell"><em class="t">Continua sua, com o caminho mostrado por mim</em></span></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><span class="chip"><i></i>Como funciona</span><h2>3 passos. <span class="hl">Uma aula.</span></h2></div>
+    <div class="head"><span class="chip"><i></i>Como funciona?</span><h2>Apenas três<br><span class="hl">passos simples.</span></h2></div>
     <div class="steps">
-      <div class="stp"><span class="n">01</span><h3>Você marca a aula</h3><p>Depois da compra você recebe o link pra escolher o horário. A aula é por Google Meet.</p></div>
+      <div class="stp"><span class="n">01</span><h3>Você marca a aula</h3><p>Depois da compra você recebe o link pra escolher o horário. A aula é ao vivo pelo Google Meet.</p></div>
       <div class="stp"><span class="n">02</span><h3>Eu analiso a sua conta</h3><p>Olho seus anúncios, preços e números como se a conta fosse minha.</p></div>
       <div class="stp"><span class="n">03</span><h3>Você sai com o plano</h3><p>As estratégias pro seu caso e o próximo passo definido. A mão na massa é sua.</p></div>
     </div>
@@ -358,15 +405,20 @@ cakto-upsell-reject.no:defined{padding:0}
         <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><div><b>1 aula individual comigo</b><small>1 hora, ao vivo pelo Google Meet</small></div><span class="v free">INCLUSO</span></li>
         <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg></span><div><b>Análise da sua conta</b><small>Anúncios, preços e números olhados por mim</small></div><span class="v free">INCLUSO</span></li>
         <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M16.5 8.5a5 5 0 010 7M19.5 6a8.5 8.5 0 010 12"/></svg></span><div><b>Estratégia e próximo passo</b><small>Você sai sabendo o que fazer</small></div><span class="v free">INCLUSO</span></li>
-        <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M16.5 8.5a5 5 0 010 7M19.5 6a8.5 8.5 0 010 12"/></svg></span><div><b>Bônus: Mercado Ads na Prática</b><small>Curso de anúncios patrocinados no Mercado Livre. Vendido separado por R$47.</small></div><span class="v free"><s>R$47</s> GRÁTIS</span></li>
-        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><div><b>Bônus: Minha Operação com IA</b><small>As ferramentas de IA que eu uso nas minhas contas. Vendido separado por R$67.</small></div><span class="v free"><s>R$67</s> GRÁTIS</span></li>
+        <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 .3c0 1.7-2.5 2.2-2.5 3.7"/><path d="M12 17h.01"/></svg></span><div><b>Tira-dúvidas</b><small>Espaço pra tirar dúvidas dentro da própria aula</small></div><span class="v free">INCLUSO</span></li>
+        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><div><b>Bônus: Mercado Ads na Prática</b><small>Curso de anúncios patrocinados no Mercado Livre. Vendido separado por R$147.</small></div><span class="v free"><s>R$147</s> GRÁTIS</span></li>
+        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><div><b>Bônus: Minha Operação com IA</b><small>As ferramentas de IA que eu uso nas minhas contas. Vendido separado por R$150.</small></div><span class="v free"><s>R$150</s> GRÁTIS</span></li>
       </ul>
       <div class="total">
-        <div class="de">Minha mentoria mensal custa R$2.000</div>
-        <div class="de">Os 2 cursos de bônus, separados: <s>R$114</s></div>
+        <div class="de">Uma aula individual comigo custa R$667</div>
+        <div class="de">Os 2 cursos de bônus, separados: R$297</div>
+        <div class="de sum">Total daria: <s>R$964</s></div>
+        <span class="hj">Hoje, só nesta página,<br>tudo isso por:</span>
         <div class="por"><sup>R$</sup>497</div>
         <div class="pl">Pagamento único · cobrado no mesmo cartão ou Pix, em 1 clique</div>
+        <div class="gar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span>7 dias de garantia: se mudar de ideia, devolvo seu dinheiro.</span></div>
         <cakto-upsell-buttons><cakto-upsell-accept class="btn" data-upsell="aceitar"None bg-color="#ffc21a" text-color="#0b0b0c" upsell-accept-url="members_area" offer-id="k2m5tin" app-base-url="https://app.cakto.com.br/" offer-type="upsell" upsell-reject-url="https://codigodevenda.com/tira-duvidas/">Sim, quero minha aula</cakto-upsell-accept></cakto-upsell-buttons>
+        <p class="urg">Essa condição só aparece agora, logo depois da sua compra. Se fechar esta página, ela não volta.</p>
         <cakto-upsell-buttons><cakto-upsell-reject class="no" data-upsell="recusar" upsell-reject-url="https://codigodevenda.com/tira-duvidas/">Não, obrigado. Vou seguir só com o curso.</cakto-upsell-reject></cakto-upsell-buttons>
       </div>
     </div>
