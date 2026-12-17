@@ -306,17 +306,64 @@ cakto-upsell-accept.btn:defined{padding:0}
 cakto-upsell-reject.no{cursor:pointer}
 cakto-upsell-reject.no:defined{padding:0}
 @media (max-width:760px){cakto-upsell-accept.btn{width:100%}}
+
+/* Dec 17: foto dele no topo do pós-compra */
+.uh .av{display:block;width:96px;height:96px;margin:0 auto 18px;border-radius:50%;object-fit:cover;border:2px solid var(--acc);box-shadow:0 0 0 6px rgba(255,194,26,.12),0 14px 40px -10px rgba(255,194,26,.45)}
+@media (max-width:720px){.uh .av{width:80px;height:80px;margin-bottom:14px}}
+
+/* Dec 17: soma de valor, garantia e urgência na oferta */
+.total .de.sum{color:var(--tx);font-size:19px;font-weight:700;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:inline-block}
+.total .de.sum s{color:var(--tx)}
+.total .hj{display:block;margin-top:16px;font:700 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.total .por{margin-top:8px}
+.total .pl{margin-bottom:14px}
+.total .gar{display:inline-flex;align-items:center;gap:8px;margin:0 auto 26px;font-size:15px;color:var(--tx);background:rgba(255,194,26,.08);border:1px solid rgba(255,194,26,.3);padding:10px 14px;border-radius:12px;text-align:left}
+.total .gar svg{color:var(--acc);flex:none}
+.total .urg{color:var(--mut);font-size:14px;line-height:1.5;max-width:380px;margin:14px auto 0}
+
+/* Dec 17: pilulas e botao iguais ao upsell */
+.uh .tbd.l{display:inline-flex;align-items:center;gap:8px;font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(255,194,26,.35);background:rgba(255,194,26,.08);padding:9px 14px;border-radius:999px;margin:10px 4px 0!important}
+.uh .tbd.l::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc);flex:none}
+cakto-upsell-accept.btn{--ck-mh:72px}
+cakto-upsell-accept.btn:not(:defined){display:flex;align-items:center;justify-content:center;min-height:72px;padding:18px 28px;font-size:20px;line-height:1.15;text-align:center}
+
+.uh h1{font-size:clamp(40px,5.8vw,72px);max-width:20ch}
+
+/* Dec 17c: comparativo no estilo da página do curso (vídeo solto x código de venda) */
+.cmp3 .r{display:grid;grid-template-columns:1fr 1fr!important;border-top:1px solid var(--line)}
+.cmp3 .r:first-child{border-top:0}
+.cmp3 .r>span{display:flex;align-items:center;padding:20px 22px!important;margin:0;font-size:15.5px;line-height:1.45}
+.cmp3 .r>span.no{color:var(--mut);background:none;font-weight:400}
+.cmp3 .r>span.yes{background:rgba(255,194,26,.07);color:var(--tx);font-weight:700;border-left:1px solid rgba(255,194,26,.3)}
+.cmp3 .h>span{display:flex!important;font:700 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.cmp3 .h>span.no{color:var(--mut)}
+.cmp3 .h>span.yes{color:var(--acc)}
+.cmp3 .t{font-style:normal;display:block}
+.cmp3 .no .t:before{content:"✗ ";color:#ff6b6b;font-weight:700}
+.cmp3 .yes .t:before{content:"✓ ";color:var(--acc)}
+@media (max-width:720px){.cmp3 .r>span{padding:14px 12px!important;font-size:13.5px;line-height:1.4}.cmp3 .h>span{font-size:11px}}
+
+.cmp3 .no .t:before{content:none}
+.cmp3 .r>span.no{text-decoration:none!important;text-align:left;justify-content:flex-start}
+.cmp3 .r>span.no .t{text-decoration:none!important}
+.cmp3 .r>span.no{max-width:none;margin:0;display:flex}
+
+.total .de:not(.sum){white-space:nowrap}
+@media (max-width:720px){.total .de:not(.sum){font-size:clamp(12.5px,3.6vw,17px)}}
+.total .hj{line-height:1.4}
+.total .de.sum s{font-size:30px;text-decoration-color:#ff5c5c;text-decoration-thickness:3px}
 </style>
 </head>
 <body>
-<div class="bnr"><b>Espera:</b> tem uma opção mais simples pra você.</div>
+<div class="bnr"><b>Espera:</b> tem uma última opção pra você agora.</div>
 <main>
 <section class="uh">
   <div class="wrap">
-    <span class="chip"><i></i>Última opção</span>
-    <h1>Não quer a aula estratégica? Traz suas perguntas pra <span class="hl">uma aula comigo.</span></h1>
+    <img class="av" src="/curso/img/avatar.webp" alt="Matheus Muniz" width="96" height="96" decoding="async">
+    <span class="chip"><i></i>Antes de você ir</span>
+    <h1>Não quer a aula estratégica?<br>Traz suas perguntas pra<br><span class="hl">um tira-dúvidas comigo.</span></h1>
     <p class="sub">É uma <b>aula individual de tira-dúvidas</b>. Você chega com as perguntas e eu respondo, olhando o seu caso. Uma aula só, pra destravar o que estiver te segurando.</p>
-    <div class="tbd l">40 minutos · ao vivo pelo Google Meet</div>
+    <br><div class="tbd l">40 minutos · ao vivo pelo Google Meet</div>
     <div class="tbd l" style="margin-left:8px">+ bônus: Mercado Ads na Prática</div>
     <div class="cta-c" style="margin-top:34px">
       <cakto-upsell-buttons><cakto-upsell-accept class="btn" data-downsell="aceitar" id="hero-cta" bg-color="#ffc21a" text-color="#0b0b0c" upsell-accept-url="members_area" offer-id="342rznu" app-base-url="https://app.cakto.com.br/" offer-type="downsell" upsell-reject-url="members_area">Sim, quero tirar minhas dúvidas</cakto-upsell-accept></cakto-upsell-buttons>
@@ -327,13 +374,13 @@ cakto-upsell-reject.no:defined{padding:0}
 
 <section class="sec alt">
   <div class="wrap">
-    <div class="head"><span class="chip"><i></i>A diferença</span><h2>Quem puxa a aula <span class="hl">é você.</span></h2></div>
-    <div class="cmp" role="table" aria-label="Aula estratégica comparada com aula tira-dúvidas">
-      <div class="r h" role="row"><span role="columnheader"></span><span role="columnheader">Aula estratégica</span><span role="columnheader">Tira-dúvidas</span></div>
-      <div class="r" role="row"><b role="rowheader">Quem puxa</b><span role="cell">Eu analiso a conta e passo a estratégia</span><span role="cell">Você traz as perguntas e eu respondo</span></div>
-      <div class="r" role="row"><b role="rowheader">Foco</b><span role="cell">Plano completo pra sua conta</span><span role="cell">O que estiver te travando agora</span></div>
-      <div class="r" role="row"><b role="rowheader">Bônus</b><span role="cell">Mercado Ads + Minha Operação com IA</span><span role="cell">Mercado Ads na Prática</span></div>
-      <div class="r" role="row"><b role="rowheader">Investimento</b><span role="cell">R$497</span><span role="cell">R$297, uma vez</span></div>
+    <div class="head"><span class="chip"><i></i>A diferença</span><h2>Quem puxa a aula<br><span class="hl">é você.</span></h2></div>
+    <div class="cmp cmp3" role="table" aria-label="Aula estratégica comparada com aula tira-dúvidas">
+      <div class="r h" role="row"><span class="no" role="columnheader">Aula estratégica</span><span class="yes" role="columnheader">Tira-dúvidas</span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Eu analiso a conta e passo a estratégia</em></span><span class="yes" role="cell"><em class="t">Você traz as perguntas e eu respondo</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Plano completo pra sua conta</em></span><span class="yes" role="cell"><em class="t">O que estiver te travando</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">Mercado Ads na Prática + Minha Operação com IA</em></span><span class="yes" role="cell"><em class="t">Mercado Ads na Prática</em></span></div>
+      <div class="r" role="row"><span class="no" role="cell"><em class="t">R$497</em></span><span class="yes" role="cell"><em class="t">R$297</em></span></div>
     </div>
     <p class="tip"><b>Dica:</b> assiste o curso, anota tudo o que travar e traz pra aula. Quanto melhor a pergunta, mais você tira dela.</p>
   </div>
@@ -346,12 +393,18 @@ cakto-upsell-reject.no:defined{padding:0}
       <ul class="stack">
         <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><div><b>1 aula individual comigo</b><small>40 minutos, ao vivo pelo Google Meet</small></div><span class="v free">INCLUSO</span></li>
         <li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Suas perguntas respondidas</b><small>Olhando o seu caso, não resposta genérica</small></div><span class="v free">INCLUSO</span></li>
-        <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M16.5 8.5a5 5 0 010 7M19.5 6a8.5 8.5 0 010 12"/></svg></span><div><b>Bônus: Mercado Ads na Prática</b><small>Curso de anúncios patrocinados no Mercado Livre. Vendido separado por R$47.</small></div><span class="v free"><s>R$47</s> GRÁTIS</span></li>
+        <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M16.5 8.5a5 5 0 010 7M19.5 6a8.5 8.5 0 010 12"/></svg></span><div><b>Bônus: Mercado Ads na Prática</b><small>Curso de anúncios patrocinados no Mercado Livre. Vendido separado por R$147.</small></div><span class="v free"><s>R$147</s> GRÁTIS</span></li>
       </ul>
       <div class="total">
+        <div class="de">Uma aula individual comigo custa R$445</div>
+        <div class="de">O curso de bônus, separado: R$147</div>
+        <div class="de sum">Total daria: <s>R$592</s></div>
+        <span class="hj">Hoje, só nesta página,<br>tudo isso por:</span>
         <div class="por"><sup>R$</sup>297</div>
         <div class="pl">Pagamento único · cobrado no mesmo cartão ou Pix, em 1 clique</div>
+        <div class="gar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span>7 dias de garantia: se mudar de ideia, devolvo seu dinheiro.</span></div>
         <cakto-upsell-buttons><cakto-upsell-accept class="btn" data-downsell="aceitar"None bg-color="#ffc21a" text-color="#0b0b0c" upsell-accept-url="members_area" offer-id="342rznu" app-base-url="https://app.cakto.com.br/" offer-type="downsell" upsell-reject-url="members_area">Sim, quero tirar minhas dúvidas</cakto-upsell-accept></cakto-upsell-buttons>
+        <p class="urg">Essa condição só aparece agora, logo depois da sua compra. Se fechar esta página, ela não volta.</p>
         <cakto-upsell-buttons><cakto-upsell-reject class="no" data-downsell="recusar" upsell-reject-url="members_area">Não, obrigado. Vou seguir só com o curso.</cakto-upsell-reject></cakto-upsell-buttons>
       </div>
     </div>
