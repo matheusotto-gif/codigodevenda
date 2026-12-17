@@ -543,6 +543,10 @@ footer b{color:var(--mut)}
 .final{padding-bottom:clamp(48px,7vw,80px)}
 /* Dec 17: título do topo um pouco menor no celular pra "todo mês. Por que" caber na mesma linha */
 @media (max-width:720px){.hero h1{font-size:min(40px,calc((100vw - 40px) / 9.4))}}
+/* Dec 17: números do "Como funciona?" no mesmo estilo dos erros (01 contornado em dourado) */
+.steps li{grid-template-columns:72px 1fr}
+.steps .n{width:auto;height:auto;border-radius:0;display:block;background:none;font:900 44px/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px rgba(255,194,26,.7)}
+@media (max-width:720px){.steps li{grid-template-columns:56px 1fr}.steps .n{width:auto;height:auto;font-size:36px}}
 
 </style>
 </head>
@@ -621,10 +625,10 @@ footer b{color:var(--mut)}
     <div class="head rv"><span class="chip"><i></i>Como funciona?</span><h2>Vender no Mercado Livre <span class="hl">em 4 passos.</span></h2><p>Você não precisa de loja física, de site próprio e nem de seguidor. O cliente já está na plataforma procurando pelo que você vende.</p></div>
     <div class="how">
       <ol class="steps">
-        <li class="rv"><span class="n">1</span><div><h3>O Mercado Livre traz o cliente</h3><p>É a maior plataforma de vendas da América Latina. Todo dia tem gente lá buscando o produto que você vai vender, e você não paga pra aparecer pra ela.</p></div></li>
-        <li class="rv"><span class="n">2</span><div><h3>Você acha o produto certo</h3><p>Com uma pesquisa de mercado você descobre o que vende de verdade e onde comprar barato, perto de você ou pela internet.</p></div></li>
-        <li class="rv"><span class="n">3</span><div><h3>Anuncia</h3><p>Com as estratégias certas, seu anúncio aparece no topo das buscas e você tem mais chance de realizar vendas.</p></div></li>
-        <li class="rv"><span class="n">4</span><div><h3>Vende e recebe</h3><p>Você envia o pedido e o dinheiro cai com segurança na sua conta do Mercado Pago.</p></div></li>
+        <li class="rv"><span class="n">01</span><div><h3>O Mercado Livre traz o cliente</h3><p>É a maior plataforma de vendas da América Latina. Todo dia tem gente lá buscando o produto que você vai vender, e você não paga pra aparecer pra ela.</p></div></li>
+        <li class="rv"><span class="n">02</span><div><h3>Você acha o produto certo</h3><p>Com uma pesquisa de mercado você descobre o que vende de verdade e onde comprar barato, perto de você ou pela internet.</p></div></li>
+        <li class="rv"><span class="n">03</span><div><h3>Anuncia</h3><p>Com as estratégias certas, seu anúncio aparece no topo das buscas e você tem mais chance de realizar vendas.</p></div></li>
+        <li class="rv"><span class="n">04</span><div><h3>Vende e recebe</h3><p>Você envia o pedido e o dinheiro cai com segurança na sua conta do Mercado Pago.</p></div></li>
       </ol>
       <div class="bill rv" aria-label="Exemplo ilustrativo da conta de uma venda">
         <div class="bh"><span>A conta de uma venda</span><small>exemplo ilustrativo</small></div>
